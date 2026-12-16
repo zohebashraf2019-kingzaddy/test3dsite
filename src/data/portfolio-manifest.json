@@ -1,0 +1,170 @@
+{
+  "battle-born-custom-trailers": {
+    "desktop": "/portfolio/battle-born-custom-trailers/desktop.webp",
+    "hero": "/portfolio/battle-born-custom-trailers/desktop.webp",
+    "thumb": "/portfolio/battle-born-custom-trailers/thumb.webp",
+    "tiles": [
+      "/portfolio/battle-born-custom-trailers/tile-a.webp",
+      "/portfolio/battle-born-custom-trailers/tile-b.webp",
+      "/portfolio/battle-born-custom-trailers/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "biggest-little-events-co": {
+    "desktop": "/portfolio/biggest-little-events-co/desktop.webp",
+    "hero": "/portfolio/biggest-little-events-co/desktop.webp",
+    "thumb": "/portfolio/biggest-little-events-co/thumb.webp",
+    "tiles": [
+      "/portfolio/biggest-little-events-co/tile-a.webp",
+      "/portfolio/biggest-little-events-co/tile-b.webp",
+      "/portfolio/biggest-little-events-co/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "bismillah-food-market": {
+    "desktop": "/portfolio/bismillah-food-market/desktop.webp",
+    "hero": "/portfolio/bismillah-food-market/desktop.webp",
+    "thumb": "/portfolio/bismillah-food-market/thumb.webp",
+    "tiles": [
+      "/portfolio/bismillah-food-market/tile-a.webp",
+      "/portfolio/bismillah-food-market/tile-b.webp",
+      "/portfolio/bismillah-food-market/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#f8f8e8"
+  },
+  "chapo-sports-bar": {
+    "desktop": "/portfolio/chapo-sports-bar/desktop.webp",
+    "hero": "/portfolio/chapo-sports-bar/desktop.webp",
+    "thumb": "/portfolio/chapo-sports-bar/thumb.webp",
+    "tiles": [
+      "/portfolio/chapo-sports-bar/tile-a.webp",
+      "/portfolio/chapo-sports-bar/tile-b.webp",
+      "/portfolio/chapo-sports-bar/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "la-imperial-meat-market": {
+    "desktop": "/portfolio/la-imperial-meat-market/desktop.webp",
+    "hero": "/portfolio/la-imperial-meat-market/desktop.webp",
+    "thumb": "/portfolio/la-imperial-meat-market/thumb.webp",
+    "tiles": [
+      "/portfolio/la-imperial-meat-market/tile-a.webp",
+      "/portfolio/la-imperial-meat-market/tile-b.webp",
+      "/portfolio/la-imperial-meat-market/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#180808"
+  },
+  "neeksxart": {
+    "desktop": "/portfolio/neeksxart/desktop.webp",
+    "hero": "/portfolio/neeksxart/desktop.webp",
+    "thumb": "/portfolio/neeksxart/thumb.webp",
+    "tiles": [
+      "/portfolio/neeksxart/tile-a.webp",
+      "/portfolio/neeksxart/tile-b.webp",
+      "/portfolio/neeksxart/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "one-west-kitchen": {
+    "desktop": "/portfolio/one-west-kitchen/desktop.webp",
+    "hero": "/portfolio/one-west-kitchen/desktop.webp",
+    "thumb": "/portfolio/one-west-kitchen/thumb.webp",
+    "tiles": [
+      "/portfolio/one-west-kitchen/tile-a.webp",
+      "/portfolio/one-west-kitchen/tile-b.webp",
+      "/portfolio/one-west-kitchen/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#181818"
+  },
+  "potluck-food-truck": {
+    "desktop": "/portfolio/potluck-food-truck/desktop.webp",
+    "hero": "/portfolio/potluck-food-truck/desktop.webp",
+    "thumb": "/portfolio/potluck-food-truck/thumb.webp",
+    "tiles": [
+      "/portfolio/potluck-food-truck/tile-a.webp",
+      "/portfolio/potluck-food-truck/tile-b.webp",
+      "/portfolio/potluck-food-truck/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "pure-haven-studio": {
+    "desktop": "/portfolio/pure-haven-studio/desktop.webp",
+    "hero": "/portfolio/pure-haven-studio/desktop.webp",
+    "thumb": "/portfolio/pure-haven-studio/thumb.webp",
+    "tiles": [
+      "/portfolio/pure-haven-studio/tile-a.webp",
+      "/portfolio/pure-haven-studio/tile-b.webp",
+      "/portfolio/pure-haven-studio/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#f8f8f8"
+  },
+  "renos-finest-details": {
+    "desktop": "/portfolio/renos-finest-details/desktop.webp",
+    "hero": "/portfolio/renos-finest-details/desktop.webp",
+    "thumb": "/portfolio/renos-finest-details/thumb.webp",
+    "tiles": [
+      "/portfolio/renos-finest-details/tile-a.webp",
+      "/portfolio/renos-finest-details/tile-b.webp",
+      "/portfolio/renos-finest-details/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "the-compound-coffee": {
+    "desktop": "/portfolio/the-compound-coffee/desktop.webp",
+    "hero": "/portfolio/the-compound-coffee/desktop.webp",
+    "thumb": "/portfolio/the-compound-coffee/thumb.webp",
+    "tiles": [
+      "/portfolio/the-compound-coffee/tile-a.webp",
+      "/portfolio/the-compound-coffee/tile-b.webp",
+      "/portfolio/the-compound-coffee/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "v-lash-effect": {
+    "desktop": "/portfolio/v-lash-effect/desktop.webp",
+    "hero": "/portfolio/v-lash-effect/desktop.webp",
+    "thumb": "/portfolio/v-lash-effect/thumb.webp",
+    "tiles": [
+      "/portfolio/v-lash-effect/tile-a.webp",
+      "/portfolio/v-lash-effect/tile-b.webp",
+      "/portfolio/v-lash-effect/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#181808"
+  },
+  "wild-west-hardscapes": {
+    "desktop": "/portfolio/wild-west-hardscapes/desktop.webp",
+    "hero": "/portfolio/wild-west-hardscapes/desktop.webp",
+    "thumb": "/portfolio/wild-west-hardscapes/thumb.webp",
+    "tiles": [
+      "/portfolio/wild-west-hardscapes/tile-a.webp",
+      "/portfolio/wild-west-hardscapes/tile-b.webp",
+      "/portfolio/wild-west-hardscapes/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  },
+  "zona-nea-latin-lounge": {
+    "desktop": "/portfolio/zona-nea-latin-lounge/desktop.webp",
+    "hero": "/portfolio/zona-nea-latin-lounge/desktop.webp",
+    "thumb": "/portfolio/zona-nea-latin-lounge/thumb.webp",
+    "tiles": [
+      "/portfolio/zona-nea-latin-lounge/tile-a.webp",
+      "/portfolio/zona-nea-latin-lounge/tile-b.webp",
+      "/portfolio/zona-nea-latin-lounge/tile-c.webp"
+    ],
+    "sections": [],
+    "dominant": "#080808"
+  }
+}
